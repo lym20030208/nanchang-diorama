@@ -1,1 +1,9 @@
-# nanchang-diorama
+# 南昌赣江数字沙盘
+
+交互式三维城市样区。支持地点搜索、正北俯视、图层开关、地标定位和沿江漫游。
+
+![沙盘预览](docs/preview.png)
+
+浏览器可离线打开 docs/index.html。使用 GitHub Pages 时，发布来源选 main 分支的 /docs 目录。站点启用后，用公开 HTTPS 地址重新生成二维码。
+
+建筑高度和外观的估算项、数据来源见网页页脚。
